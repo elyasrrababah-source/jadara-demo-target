@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jadara Demo Target Portal</title>
+  <meta name="description" content="Educational demo target for SentinelMind assessment">
+  <style>
+    body {
+      margin: 0;
+      background: #07111f;
+      color: #dffcff;
+      font-family: Arial, sans-serif;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at center, rgba(0, 170, 255, 0.25), transparent 35%),
+        linear-gradient(135deg, #07111f, #02060d);
+    }
+
+    .panel {
+      width: 760px;
+      padding: 35px;
+      border: 1px solid #00d9ff;
+      border-radius: 18px;
+      background: rgba(0, 20, 40, 0.85);
+      box-shadow: 0 0 25px rgba(0, 217, 255, 0.35);
+    }
+
+    h1 {
+      color: #00eaff;
+      margin-bottom: 5px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: rgba(255, 70, 70, 0.15);
+      border: 1px solid #ff4b4b;
+      color: #ff8080;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 25px;
+    }
+
+    .card {
+      padding: 15px;
+      border: 1px solid rgba(0, 217, 255, 0.45);
+      border-radius: 12px;
+      background: rgba(0, 10, 25, 0.8);
+    }
+
+    .key {
+      color: #7eefff;
+      font-size: 13px;
+    }
+
+    .value {
+      font-size: 18px;
+      font-weight: bold;
+      margin-top: 6px;
+    }
+
+    footer {
+      margin-top: 25px;
+      color: #8ca7b5;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="panel">
+      <h1>Jadara Demo Target Portal</h1>
+      <p>Educational target page for SentinelMind assessment simulation.</p>
+
+      <div class="badge">Demo Vulnerability: Version Disclosure</div>
+
+      <div class="grid">
+        <div class="card">
+          <div class="key">Target Name</div>
+          <div class="value">Engineering Building Portal</div>
+        </div>
+
+        <div class="card">
+          <div class="key">Application Version</div>
+          <div class="value">Legacy Portal v2.1</div>
+        </div>
+
+        <div class="card">
+          <div class="key">Service Type</div>
+          <div class="value">Public Web Portal</div>
+        </div>
+
+        <div class="card">
+          <div class="key">Risk Level</div>
+          <div class="value">Medium / Educational</div>
+        </div>
+      </div>
+
+      <footer>
+        This page is intentionally created as a safe educational target for assessment demonstration only.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
